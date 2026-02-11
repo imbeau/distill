@@ -1,0 +1,10 @@
+{
+  "mode": "b2b",
+  "inboxPath": "~/.feedback-inbox",
+  "themes": ["export", "onboarding", "api", "billing", "performance", "search", "mobile", "integrations"],
+  "featureAreas": {},
+  "segments": ["enterprise", "mid_market", "smb"],
+  "chunkingThreshold": 500,
+  "maxDistillsPerSource": 20,
+  "recentWindowDays": 30
+}
